@@ -130,3 +130,5 @@ Example output (classification report):
 * Deploy with **Flask/Streamlit** for real-time predictions
 * Add visualization dashboard for sentiment trends
 
+# OUTPUT
+<img width="1919" height="1140" alt="Image" src="https://github.com/user-attachments/assets/c35382b8-59a8-4827-81c1-2edfb59f9076" />
